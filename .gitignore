@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+
+# Composer
+/vendor/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Build
+/build/
+
